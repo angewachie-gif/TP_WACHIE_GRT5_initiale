@@ -1,4 +1,3 @@
-# TP_WACHIE_GRT5_initiale
 # TP VoIP : déploiement d'un réseau VoIP d'entreprise
 
 **Auteur :** WACHIE SIMO ANGE GLADYS, GRT5
